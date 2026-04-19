@@ -1,0 +1,19 @@
+{
+    "setting": {
+        "urlCheck": true,
+        "es6": true,
+        "postcss": true,
+        "minified": true,
+        "newFeature": true,
+        "autoCompile": true,
+        "compileHotReLoad": true,
+        "nativeCompile": true,
+        "useCompilerPlugins": [
+            "typescript",
+            "less"
+        ]
+    },
+    "appid": "tt96c6e07b08a0bb5b01",
+    "projectname": "Wallpaper",
+    "douyinProjectType": "native"
+}
